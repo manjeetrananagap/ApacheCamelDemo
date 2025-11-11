@@ -1,0 +1,5 @@
+This is an invalid order file format for testing error handling.
+Order ID: ORD-2024-003
+Customer: Test Customer
+Product: Sample Product
+This file should be routed to the error handler since it's not JSON or XML format.

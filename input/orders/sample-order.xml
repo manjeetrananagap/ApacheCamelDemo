@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<order>
+    <orderId>ORD-2024-002</orderId>
+    <customerId>CUST-67890</customerId>
+    <customerName>Jane Smith</customerName>
+    <customerEmail>jane.smith@example.com</customerEmail>
+    <orderDate>2024-11-11T11:15:00Z</orderDate>
+    <items>
+        <item>
+            <productId>PROD-003</productId>
+            <productName>Bluetooth Speaker</productName>
+            <quantity>1</quantity>
+            <unitPrice>129.99</unitPrice>
+            <totalPrice>129.99</totalPrice>
+        </item>
+        <item>
+            <productId>PROD-004</productId>
+            <productName>Phone Case</productName>
+            <quantity>3</quantity>
+            <unitPrice>24.99</unitPrice>
+            <totalPrice>74.97</totalPrice>
+        </item>
+    </items>
+    <subtotal>204.96</subtotal>
+    <shippingAddress>
+        <street>456 Oak Avenue</street>
+        <city>Springfield</city>
+        <state>NY</state>
+        <zipCode>54321</zipCode>
+        <country>USA</country>
+    </shippingAddress>
+    <paymentMethod>
+        <type>debit_card</type>
+        <lastFourDigits>5678</lastFourDigits>
+    </paymentMethod>
+    <status>pending</status>
+</order>

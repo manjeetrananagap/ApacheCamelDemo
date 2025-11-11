@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    
+    <!-- Console appender for demo output -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+    
+    <!-- File appender for persistent logging -->
+    <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+        <file>logs/camel-demo.log</file>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+    
+    <!-- Camel specific logging -->
+    <logger name="org.apache.camel" level="INFO"/>
+    <logger name="com.middleware.demo.camel" level="DEBUG"/>
+    
+    <!-- ActiveMQ logging (reduce verbosity) -->
+    <logger name="org.apache.activemq" level="WARN"/>
+    
+    <!-- Jetty logging (reduce verbosity) -->
+    <logger name="org.eclipse.jetty" level="WARN"/>
+    
+    <!-- Root logger -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="FILE"/>
+    </root>
+    
+</configuration>
