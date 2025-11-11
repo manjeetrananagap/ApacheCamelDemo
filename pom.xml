@@ -98,7 +98,7 @@
         <!-- ActiveMQ for JMS -->
         <dependency>
             <groupId>org.apache.activemq</groupId>
-            <artifactId>activemq-camel</artifactId>
+            <artifactId>activemq-kahadb-store</artifactId>
             <version>5.17.6</version>
         </dependency>
         
